@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLVER</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+
+</head>
+<body>
+
+    <!-- Navbar -->
+  <header>
+    <h1>CodeReview AI</h1>
+    <nav>
+      <a href="#">Product</a>
+      <a href="#">How it works</a>
+      <a href="#">Pricing</a>
+      <a href="#">Docs</a>
+      <a href="#">Security</a>
+    </nav>
+    <a href="#" class="cta-btn">Try it</a>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Review code. Ship cleaner.</h2>
+    <p>
+      An AI-powered reviewer using the latest Gemini model that gives precise, actionable comments on your code — style, bugs, complexity, security, and tests.
+    </p>
+    <div class="buttons">
+      <a href="https://code-review-frontend-1.onrender.com" target="_blank"><button class="btn-primary">Paste code → Get review</button></a>
+      <a href="https://code-review-frontend-1.onrender.com" target="_blank"><button class="btn-secondary">See an example</button></a>
+      
+    </div>
+    <small>We don’t store your code by default. Opt-in to save history.</small>
+  </section>
+
+  <!-- Code Example -->
+  <pre><code  id="code-block">
+function fetchUser(id) {
+  return fetch(`/api/users/${id}`).then(r => r.json());
+}
+
+const processData = (data) => {
+  for (let i = 0; i < data.length; i++) {
+    for (let j = 0; j < data[i].items.length; j++) {
+      if (data[i].items[j].active) {
+        console.log(data[i].items[j].name);
+      }
+    }
+  }
+}
+  </code></pre>
+
+  <section class="features">
+    <h2>Automated, consistent reviews — every time</h2>
+    <p class="subtitle">
+      Our AI reviewer flags bugs, suggests improvements, and explains the "why" behind every recommendation.
+    </p>
+
+    <div class="features-grid">
+      <div class="feature-card fade-up">
+        <h3>Actionable Comments</h3>
+        <p>Get severity-tagged feedback with confidence levels so you know what to fix first.</p>
+      </div>
+
+      <div class="feature-card fade-up">
+        <h3>Security Checks</h3>
+        <p>Input validation, injection risks, insecure crypto, and secrets detection.</p>
+      </div>
+
+      <div class="feature-card fade-up">
+        <h3>Performance Analysis</h3>
+        <p>Spot hotspots, Big-O hints, and memory considerations automatically.</p>
+      </div>
+
+      <div class="feature-card fade-up">
+        <h3>Style & Consistency</h3>
+        <p>Naming conventions, lint parity, and documentation suggestions.</p>
+      </div>
+
+      <div class="feature-card fade-up">
+        <h3>Test Suggestions</h3>
+        <p>Edge cases, property-based ideas, and failure path recommendations.</p>
+      </div>
+
+      <div class="feature-card fade-up">
+        <h3>Diff-Ready Snippets</h3>
+        <p>Copy-pasteable suggestions that integrate seamlessly with your workflow.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section fade-up">
+    <h2>Paste your code. Get a review in seconds.</h2>
+    <p>No signup required</p>
+    <div class="cta-buttons">
+      <a href="https://code-review-frontend-1.onrender.com" target="_blank" class="btn primary">Try a quick review →</a>
+      <a href="https://aistudio.google.com/apikey" target="_blank" class="btn secondary">View API docs</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer fade-up">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3><span class="logo">💻</span> CodeReview AI</h3>
+        <p>AI-powered code reviews using the latest Gemini model. Fast, precise, actionable.</p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">How it works</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Docs</a></li>
+            <li><a href="#">API</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Status</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy</a></li>
+            <li><a href="#">Terms</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 CodeReview AI. All rights reserved.</p>
+      <div class="socials">
+        <a href="#">🐦</a>
+        <a href="#">💼</a>
+        <a href="#">📧</a>
+      </div>
+    </div>
+  </footer>
+
+    <script src="./script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+
+</body>
+</html>

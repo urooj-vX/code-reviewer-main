@@ -1,0 +1,378 @@
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f0f0f;
+    color: #e5e5e5;
+    line-height: 1.6;
+    background: url(./_\ \(4\).jpeg);
+    background-size: cover;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+
+}
+
+header h1 {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #e74242;
+}
+
+nav a {
+    margin: 0 1rem;
+    text-decoration: none;
+    color: #e5e5e5;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: #e74242;
+}
+
+.cta-btn {
+    background: #e74242;
+    color: #fff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.cta-btn:hover {
+    background: #000;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-bottom: 4rem ;
+    padding: 2rem;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.hero h2 {
+    font-size: 8rem;
+    font-weight: 900;
+    color: #efbdbd;
+    margin: 3rem;
+    padding-left: 100px;
+    padding-right: 100px;
+    line-height: 10rem;
+
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #ffffff;
+    margin-bottom: 2rem;
+    font-size: 1.8rem;
+    padding-left: 80px;
+    padding-right: 80px;
+}
+
+.hero .buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.btn-primary {
+    background: #ce0808;
+    color: #fff;
+    padding: 0.8rem 1.6rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+.btn-primary:hover {
+    background: #ce0808;
+    box-shadow: 0 0 15px rgba(247, 47, 47, 0.6);
+    transform: translateY(-3px);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 1px solid #3a3a3a;
+    color: #e5e5e5;
+    padding: 0.8rem 1.6rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.btn-secondary:hover {
+    border-color: #ba0404;
+    background: #ce0808;
+    box-shadow: 0 0 15px rgba(247, 47, 47, 0.6);
+    transform: translateY(-3px);
+}
+
+/* Code Block */
+pre {
+    background: #1a1a1a;
+    color: #e5e5e5;
+    text-align: left;
+    padding: 1.5rem;
+    border-radius: 12px;
+    overflow-x: auto;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 0.95rem;
+    max-width: 700px;
+    margin-left: 400px ;
+}
+
+
+
+
+
+
+#code-block::after {
+  content: "▌";
+  color: #00ffcc;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* Section Title */
+.features {
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.features h2 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #efbdbd;
+    margin-bottom: 1rem;
+    margin-top: 3rem;
+}
+
+.features .subtitle {
+    color: #fff;
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: 0 auto 3rem auto;
+}
+
+/* Grid */
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Cards */
+.feature-card {
+    background: #141414;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    padding: 2rem;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+    opacity: 0;
+    /* hidden for animation */
+    transform: translateY(40px);
+}
+
+.feature-card h3 {
+    font-size: 1.3rem;
+    margin: 0.5rem 0 0.8rem 0;
+    color: #fff;
+}
+
+.feature-card p {
+    color: #a1a1a1;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Icon */
+.feature-card .icon {
+    font-size: 1.8rem;
+    display: inline-block;
+    margin-bottom: 0.8rem;
+}
+
+/* Hover Effect */
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: #ba0404;
+    box-shadow: 0 0 20px rgba(186, 4, 4, 0.4);
+}
+
+/* Fade-in animation */
+.fade-in {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+    transition: all 0.7s ease;
+}
+
+/* CTA Section */
+.cta-section {
+    text-align: center;
+    padding: 5rem 2rem;
+    background: #141414;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 4rem auto;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.cta-section h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.cta-section p {
+    color: #a1a1a1;
+    margin-bottom: 2rem;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Buttons */
+.btn {
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn.primary {
+    background: #e74242;
+    color: #fff;
+}
+
+.btn.primary:hover {
+    background: #ce0808;
+    box-shadow: 0 0 15px rgba(247, 47, 47, 0.6);
+    transform: translateY(-3px);
+}
+
+.btn.secondary {
+    background: #0a0a0a;
+    color: #fff;
+    border: 1px solid #333;
+}
+
+.btn.secondary:hover {
+    background: #333;
+    transform: translateY(-3px);
+}
+
+/* Footer */
+.footer {
+    padding: 3rem 2rem;
+    background: #0a0a0a;
+    border-top: 1px solid #222;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-brand h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+}
+
+.footer-brand p {
+    max-width: 300px;
+    font-size: 0.9rem;
+    color: #a1a1a1;
+}
+
+.footer-links {
+    display: flex;
+    gap: 4rem;
+}
+
+.footer-links h4 {
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links ul li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-links ul li a {
+    color: #a1a1a1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+}
+
+.footer-links ul li a:hover {
+    color: #fff;
+}
+
+.footer-bottom {
+    margin-top: 2rem;
+    border-top: 1px solid #222;
+    padding-top: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-bottom p {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.socials a {
+    margin-left: 1rem;
+    font-size: 1.2rem;
+    text-decoration: none;
+    color: #a1a1a1;
+}
+
+.socials a:hover {
+    color: #fff;
+}
+
+/* Fade Animation */
+.fade-in {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+    transition: all 0.7s ease;
+}
